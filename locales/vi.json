@@ -1,0 +1,87 @@
+{
+    "hero": {
+        "fe": {
+            "title": "Tôi xây dựng các ứng dụng web hiện đại, tương thích trên nhiều thiết bị và hiệu năng cao bằng React và Next.js.",
+            "item_one": "Kỹ sư công nghệ thông tin",
+            "item_two": "Frontend Developer",
+            "item_three": "Tập trung UI/UX",
+            "buttonView": "Xem dự án của tôi",
+            "scrollTitle": "Kéo xuống"
+        },
+        "be": {
+            "title": "Tôi xây dựng các hệ thống backend có khả năng mở rộng và hiệu năng cao bằng Java, Spring Boot và API RESTful.",
+            "item_one": "Kỹ sư công nghệ thông tin",
+            "item_two": "Backend Developer",
+            "item_three": "RESTful API",
+            "buttonView": "Xem dự án của tôi",
+            "scrollTitle": "Kéo xuống"
+        }
+    },
+    "skills": {
+        "title": "Kỹ năng",
+        "fe": {
+            "softSkills": "Kỹ năng mềm",
+            "languages": "Ngôn ngữ",
+            "frontend": "Frontend",
+            "stateManagement": "Quản lý trạng thái",
+            "backendDatabase": "Backend & Cơ sở dữ liệu",
+            "tools": "Công cụ"
+        },
+        "be": {
+            "softSkills": "Kỹ năng mềm",
+            "languages": "Ngôn ngữ",
+            "backend": "Backend",
+            "database": "Cơ sở dữ liệu",
+            "securityPerformance": "Bảo mật & Hiệu năng",
+            "tools": "Công cụ & Hạ tầng"
+        },
+        "items": {
+            "problemSolving": "Giải quyết vấn đề",
+            "communication": "Kỹ năng giao tiếp",
+            "teamwork": "Làm việc nhóm & hợp tác",
+            "fastLearning": "Học nhanh & thích nghi",
+            "english": "Tiếng Anh (B1)",
+            "html": "HTML5",
+            "css": "CSS3",
+            "javascript": "JavaScript",
+            "typescript": "TypeScript",
+            "react": "ReactJS",
+            "next": "Next.js",
+            "tailwind": "Tailwind CSS",
+            "bootstrap": "Bootstrap",
+            "responsive": "Thiết kế responsive",
+            "redux": "Redux Toolkit",
+            "zustand": "Zustand",
+            "reactQuery": "React Query",
+            "restApi": "RESTful API",
+            "mssql": "SQL Server",
+            "mysql": "MySQL",
+            "mongodb": "MongoDB",
+            "java": "Java",
+            "spring": "Spring Boot",
+            "jwt": "Xác thực JWT",
+            "oauth": "OAuth2 (Google, GitHub)",
+            "vnpay": "Cổng thanh toán VNPAY",
+            "redis": "Redis (Cache, Session, Refresh Token)",
+            "bucket4j": "Giới hạn request Bucket4j",
+            "rabbitmq": "RabbitMQ",
+            "springAi": "Spring AI",
+            "git": "Git",
+            "postman": "Postman",
+            "figma": "Figma",
+            "antd": "Ant Design",
+            "swiper": "Swiper"
+        }
+    },
+    "projects": {
+        "title": "Dự án",
+        "viewDetail": "Xem chi tiết",
+        "hideDetail": "Ẩn chi tiết"
+    },
+    "resume": {
+        "title": "Bản tóm tắt"
+    },
+    "contact": {
+        "title": "Liên hệ"
+    }
+}

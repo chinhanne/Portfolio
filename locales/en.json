@@ -1,0 +1,87 @@
+{
+    "hero": {
+        "fe": {
+            "title": "I build modern, responsive and high-performance web applications using React & Next.js.",
+            "item_one": "Information technology engineer",
+            "item_two": "Frontend Developer",
+            "item_three": "UI/UX Focused",
+            "buttonView": "View My Work",
+            "scrollTitle": "Scroll Down"
+        },
+        "be": {
+            "title": "I build scalable and high-performance backend systems using Java, Spring Boot, and RESTful APIs.",
+            "item_one": "Information technology engineer",
+            "item_two": "Backend Developer",
+            "item_three": "RESTful API",
+            "buttonView": "View My Work",
+            "scrollTitle": "Scroll Down"
+        }
+    },
+    "skills": {
+        "title": "Skills",
+        "fe": {
+            "softSkills": "Soft Skills",
+            "languages": "Languages",
+            "frontend": "Frontend",
+            "stateManagement": "State Management",
+            "backendDatabase": "Backend & Database",
+            "tools": "Tools"
+        },
+        "be": {
+            "softSkills": "Soft Skills",
+            "languages": "Languages",
+            "backend": "Backend",
+            "database": "Database",
+            "securityPerformance": "Security & Performance",
+            "tools": "Tools & Infrastructure"
+        },
+        "items": {
+            "problemSolving": "Problem-Solving",
+            "communication": "Communication Skills",
+            "teamwork": "Teamwork & Collaboration",
+            "fastLearning": "Fast Learning & Adaptability",
+            "english": "English (B1)",
+            "html": "HTML5",
+            "css": "CSS3",
+            "javascript": "JavaScript",
+            "typescript": "TypeScript",
+            "react": "ReactJS",
+            "next": "Next.js",
+            "tailwind": "Tailwind CSS",
+            "bootstrap": "Bootstrap",
+            "responsive": "Responsive Design",
+            "redux": "Redux Toolkit",
+            "zustand": "Zustand",
+            "reactQuery": "React Query",
+            "restApi": "RESTful API",
+            "mssql": "MSSQL Server",
+            "mysql": "MySQL",
+            "mongodb": "MongoDB",
+            "java": "Java",
+            "spring": "Spring Boot",
+            "jwt": "JWT Authentication",
+            "oauth": "OAuth2 (Google, GitHub)",
+            "vnpay": "VNPAY Payment Gateway",
+            "redis": "Redis (Cache, Session, Refresh Token)",
+            "bucket4j": "Bucket4j Rate Limiting",
+            "rabbitmq": "RabbitMQ",
+            "springAi": "Spring AI",
+            "git": "Git",
+            "postman": "Postman",
+            "figma": "Figma",
+            "antd": "Ant Design",
+            "swiper": "Swiper"
+        }
+    },
+    "projects": {
+        "title": "Projects",
+        "viewDetail": "View Details",
+        "hideDetail": "Hide Details"
+    },
+    "resume": {
+        "title": "Resume"
+    },
+    "contact": {
+        "title": "Contact"
+    }
+}
