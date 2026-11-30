@@ -139,6 +139,7 @@ export default function Hero() {
                 <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500 text-2xl font-extrabold text-white shadow-lg shadow-indigo-500/25">
                   ND
                 </div>
+                {/* <div>Test</div> */}
                 <div>
                   <p className="text-xs font-mono uppercase tracking-wider text-indigo-600 dark:text-cyan-400">
                     {isFe ? "Frontend Profile" : "Backend Profile"}
