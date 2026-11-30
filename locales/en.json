@@ -1,87 +1,269 @@
 {
-    "hero": {
-        "fe": {
-            "title": "I build modern, responsive and high-performance web applications using React & Next.js.",
-            "item_one": "Information technology engineer",
-            "item_two": "Frontend Developer",
-            "item_three": "UI/UX Focused",
-            "buttonView": "View My Work",
-            "scrollTitle": "Scroll Down"
-        },
-        "be": {
-            "title": "I build scalable and high-performance backend systems using Java, Spring Boot, and RESTful APIs.",
-            "item_one": "Information technology engineer",
-            "item_two": "Backend Developer",
-            "item_three": "RESTful API",
-            "buttonView": "View My Work",
-            "scrollTitle": "Scroll Down"
-        }
+  "nav": {
+    "skills": "Skills",
+    "experience": "Experience & Education",
+    "experienceBe": "Education",
+    "projects": "Projects",
+    "resume": "Resume",
+    "contact": "Contact",
+    "available": "Open to opportunities"
+  },
+  "hero": {
+    "fe": {
+      "badge": "Frontend Developer • Mebisoft Company",
+      "name": "Nhan Do Chi",
+      "role": "Frontend Developer",
+      "summary": "Frontend Developer with nearly 1 year of experience building responsive web applications using React.js, Next.js, TypeScript, and Tailwind CSS. Skilled in translating Figma designs into user-friendly interfaces, developing reusable components, integrating REST APIs, and managing application state. Focused on writing maintainable code and delivering consistent user experiences across devices.",
+      "item_one": "Nearly 1 year of experience",
+      "item_two": "Mebisoft Company (Jan. 2026 - Present)",
+      "item_three": "Go Vap district, Ho Chi Minh city",
+      "buttonView": "Explore Projects",
+      "buttonResume": "View CV",
+      "scrollTitle": "Scroll down",
+      "stats": {
+        "expValue": "~1 Year",
+        "expLabel": "Frontend Experience",
+        "projValue": "3 Projects",
+        "projLabel": "Production Web Apps",
+        "focusValue": "React & Next.js",
+        "focusLabel": "Core Specialization"
+      }
     },
-    "skills": {
-        "title": "Skills",
-        "fe": {
-            "softSkills": "Soft Skills",
-            "languages": "Languages",
-            "frontend": "Frontend",
-            "stateManagement": "State Management",
-            "backendDatabase": "Backend & Database",
-            "tools": "Tools"
-        },
-        "be": {
-            "softSkills": "Soft Skills",
-            "languages": "Languages",
-            "backend": "Backend",
-            "database": "Database",
-            "securityPerformance": "Security & Performance",
-            "tools": "Tools & Infrastructure"
-        },
-        "items": {
-            "problemSolving": "Problem-Solving",
-            "communication": "Communication Skills",
-            "teamwork": "Teamwork & Collaboration",
-            "fastLearning": "Fast Learning & Adaptability",
-            "english": "English (B1)",
-            "html": "HTML5",
-            "css": "CSS3",
-            "javascript": "JavaScript",
-            "typescript": "TypeScript",
-            "react": "ReactJS",
-            "next": "Next.js",
-            "tailwind": "Tailwind CSS",
-            "bootstrap": "Bootstrap",
-            "responsive": "Responsive Design",
-            "redux": "Redux Toolkit",
-            "zustand": "Zustand",
-            "reactQuery": "React Query",
-            "restApi": "RESTful API",
-            "mssql": "MSSQL Server",
-            "mysql": "MySQL",
-            "mongodb": "MongoDB",
-            "java": "Java",
-            "spring": "Spring Boot",
-            "jwt": "JWT Authentication",
-            "oauth": "OAuth2 (Google, GitHub)",
-            "vnpay": "VNPAY Payment Gateway",
-            "redis": "Redis (Cache, Session, Refresh Token)",
-            "bucket4j": "Bucket4j Rate Limiting",
-            "rabbitmq": "RabbitMQ",
-            "springAi": "Spring AI",
-            "git": "Git",
-            "postman": "Postman",
-            "figma": "Figma",
-            "antd": "Ant Design",
-            "swiper": "Swiper"
-        }
-    },
-    "projects": {
-        "title": "Projects",
-        "viewDetail": "View Details",
-        "hideDetail": "Hide Details"
-    },
-    "resume": {
-        "title": "Resume"
-    },
-    "contact": {
-        "title": "Contact"
+    "be": {
+      "badge": "Java Backend Intern • Ho Chi Minh City University of Technology",
+      "name": "Nhan Do Chi",
+      "role": "Java Backend Intern",
+      "summary": "Information Technology student at Ho Chi Minh City University of Technology focused on Java Backend development with Spring Boot, relational database design in MySQL, RESTful APIs, JWT & OAuth2 authentication, Redis caching, Bucket4j rate limiting, RabbitMQ async messaging, VNPAY payment gateway, Spring AI, and AWS services.",
+      "item_one": "Engineer's Degree in Information Technology",
+      "item_two": "Ho Chi Minh City University of Technology (Sep. 2021 - Present)",
+      "item_three": "Go Vap district, Ho Chi Minh city",
+      "buttonView": "Explore Projects",
+      "buttonResume": "View CV",
+      "scrollTitle": "Scroll down",
+      "stats": {
+        "expValue": "Java & Spring Boot",
+        "expLabel": "Core Backend Stack",
+        "projValue": "2 Projects",
+        "projLabel": "Booking Room & E-Commerce",
+        "focusValue": "AWS & Docker",
+        "focusLabel": "Cloud, Caching & Messaging"
+      }
     }
+  },
+  "skills": {
+    "eyebrow": "Capabilities",
+    "title": "Technical Skills",
+    "subtitleFe": "Core technologies, UI frameworks, and state management tools I use daily to craft responsive web applications.",
+    "subtitleBe": "Programming languages, frameworks/platforms, AWS services, databases, tools, and soft skills from my Java Backend CV.",
+    "fe": {
+      "frontend": "Frontend",
+      "frontendDesc": "Core web languages & modern React frameworks",
+      "uiDesign": "UI & Design",
+      "uiDesignDesc": "Design systems, styling & Figma-to-code workflow",
+      "others": "State, API & Ecosystem",
+      "othersDesc": "Data fetching, state, validation & version control"
+    },
+    "be": {
+      "programmingLanguages": "Programming Languages",
+      "programmingLanguagesDesc": "Core backend & scripting languages",
+      "frameworksPlatforms": "Frameworks / Platforms",
+      "frameworksPlatformsDesc": "Server frameworks, APIs & web UI",
+      "awsServices": "AWS Services",
+      "awsServicesDesc": "Cloud compute, storage, IAM & serverless",
+      "database": "Database Management",
+      "databaseDesc": "Relational & NoSQL data stores",
+      "tools": "Development Tools",
+      "toolsDesc": "IDEs, containers, API testing & Git",
+      "softSkills": "Soft Skills & Languages",
+      "softSkillsDesc": "Collaboration, office suite & English"
+    },
+    "items": {
+      "problemSolving": "Problem-Solving",
+      "communication": "Communication Skills",
+      "teamwork": "Teamwork & Collaboration",
+      "computerLiteracy": "Microsoft Office (Word, Excel, PowerPoint)",
+      "fastLearning": "Fast Learning & Adaptability",
+      "english": "English (B1)",
+      "html": "HTML5",
+      "css": "CSS3",
+      "javascript": "JavaScript",
+      "typescript": "TypeScript",
+      "jquery": "jQuery",
+      "react": "React.js",
+      "next": "Next.js",
+      "tailwind": "Tailwind CSS",
+      "bootstrap": "Bootstrap",
+      "antd": "Ant Design",
+      "shadcn": "Shadcn",
+      "figma": "Figma",
+      "photoshop": "Photoshop",
+      "responsive": "Responsive Design",
+      "restApi": "REST APIs",
+      "zustand": "Zustand",
+      "tanstackQuery": "TanStack Query",
+      "gitGitlab": "Git/GitLab",
+      "redux": "Redux Toolkit",
+      "reactHookForm": "React Hook Form",
+      "zod": "Zod",
+      "mssql": "MSSQL Server",
+      "mysql": "MySQL",
+      "mongodb": "MongoDB",
+      "java": "Java",
+      "sql": "SQL",
+      "csharp": "C#",
+      "spring": "Spring Boot",
+      "aspnetCore": "ASP.NET Core",
+      "awsCloudWatch": "CloudWatch",
+      "awsLambda": "Lambda",
+      "awsCloudFormation": "CloudFormation",
+      "awsIam": "IAM",
+      "awsSns": "SNS",
+      "awsEc2": "EC2",
+      "awsS3": "S3",
+      "git": "Git",
+      "vscode": "VS Code",
+      "docker": "Docker",
+      "intellij": "IntelliJ IDEA",
+      "postman": "Postman"
+    }
+  },
+  "experience": {
+    "eyebrow": "Background",
+    "title": "Experience & Education",
+    "eyebrowBe": "Academic Background",
+    "titleBe": "Education",
+    "workLabel": "Work Experience",
+    "educationLabel": "Education",
+    "fe": {
+      "company": "Mebisoft Company",
+      "role": "Frontend Developer",
+      "period": "Jan. 2026 - Present",
+      "location": "Ho Chi Minh City",
+      "summary": "Developing production enterprise and e-commerce web applications with React.js, Next.js, TypeScript, TanStack Query, Zustand, Ant Design, and Shadcn UI.",
+      "tags": [
+        "Figma to Responsive UI",
+        "REST API Integration",
+        "Visual Workflow & Document Systems",
+        "E-Commerce & Real-time SignalR"
+      ]
+    },
+    "education": {
+      "school": "Ho Chi Minh City University of Technology",
+      "degree": "Engineer's Degree in Information Technology",
+      "period": "Sep. 2021 - Present",
+      "location": "Ho Chi Minh City"
+    }
+  },
+  "projects": {
+    "eyebrow": "Selected Work",
+    "title": "Featured Projects",
+    "subtitleFe": "Real-world web applications delivered at Mebisoft Company from Jan. 2026 to present.",
+    "subtitleBe": "Backend and full-stack projects from my Java Backend CV, featuring Spring Boot, MySQL, JWT, OAuth2, VNPAY, Redis, RabbitMQ, and Spring AI.",
+    "viewDetail": "Show Details",
+    "hideDetail": "Hide Details",
+    "techStackLabel": "Tech stack",
+    "roleLabel": "Role",
+    "repoLabel": "GitHub Repository",
+    "fe": {
+      "items": {
+        "dat": {
+          "period": "Aug. 2026 - Present",
+          "summary": "Enterprise contract & document control platform with multi-page editing, approval timelines, and a visual QR workflow builder.",
+          "b1": "Translated Figma designs into responsive interfaces for contract creation, editing, version tracking, attachment handling, and template management.",
+          "b2": "Developed multi-page document editing and preview features, including comments, feedback, history timelines, and approval tracking.",
+          "b3": "Implemented QR-based workflows and built a visual workflow builder with configurable steps, branches, participants, milestone alerts, and notifications.",
+          "b4": "Integrated REST APIs across document and workflow modules with typed responses and consistent error handling."
+        },
+        "rms": {
+          "period": "April. 2026 - July. 2026",
+          "summary": "End-to-end HR & recruitment management platform supporting candidate pipelines, performance reviews, and multi-portal workflows.",
+          "b1": "Developed responsive interfaces for candidate screening, recruitment stage management, interview scheduling, and employee profiles, including search and filtering.",
+          "b2": "Built performance review, workforce reporting, offboarding, and employee request approval features with role-based workflows.",
+          "b3": "Implemented dark mode, notifications, multilingual interfaces, and portal switching.",
+          "b4": "Integrated REST APIs across recruitment and employee management modules."
+        },
+        "nhuy": {
+          "period": "Jan. 2026 - April. 2026",
+          "summary": "Full-featured customer & admin e-commerce platform with Vietmap address selection, QR checkout, and real-time SignalR order tracking.",
+          "b1": "Translated Figma designs into responsive customer and admin interfaces using React.js, TypeScript, Tailwind CSS, and reusable UI components.",
+          "b2": "Developed product listing and detail pages with search, filtering, pagination, image galleries, and product customization.",
+          "b3": "Implemented a persistent shopping cart, Buy Now functionality, and checkout flows supporting delivery, pickup, order scheduling, Vietmap-based address selection, and QR payment.",
+          "b4": "Built admin features for order, business-hour, and product-option management, and implemented real-time order tracking and notifications using SignalR."
+        }
+      }
+    },
+    "be": {
+      "items": {
+        "booking": {
+          "period": "Dec - Present",
+          "role": "Backend Developer",
+          "summary": "Room booking system built with Spring Boot, MySQL, JWT, Redis, Bucket4j, OAuth2 (Google, GitHub), VNPAY API, RabbitMQ, and Spring AI.",
+          "b1": "Designed and developed a relational database schema in MySQL.",
+          "b2Title": "Built a room booking system using Spring Boot",
+          "b2_1": "Implemented JWT authentication, refresh token & logout with Redis",
+          "b2_2": "Integrated Google & GitHub OAuth login",
+          "b2_3": "Applied rate limiting using Bucket4j + Redis",
+          "b2_4": "Developed booking, search, statistics, and comment APIs",
+          "b2_5": "Integrated VNPAY payment gateway",
+          "b2_6": "Implemented async email sending after booking using RabbitMQ",
+          "b2_7": "Applied Spring AI for intelligent features"
+        },
+        "ecommerce": {
+          "period": "Sep - Dec 2024",
+          "role": "Backend Developer, Frontend Developer",
+          "summary": "E-commerce website built with Java, Spring Boot, MySQL, JWT, VNPAY API, Google OAuth2, and ReactJs.",
+          "b1": "Designed and developed a relational database schema in MySQL.",
+          "b2Title": "Built and optimized RESTful APIs for:",
+          "b2_1": "User authentication, including Google OAuth2 login.",
+          "b2_2": "Product management, Shopping cart functionality, Order processing, Discount management, Inventory tracking, Payment integration using VNPAY, Manage product comments.",
+          "b2_3": "Implemented JWT authentication for security and seamless session management.",
+          "b2_4": "Integrated APIs into the React frontend.",
+          "b2_5": "Used Axios for efficient asynchronous data fetching.",
+          "b2_6": "Configured CORS to enable secure cross-origin requests."
+        }
+      }
+    }
+  },
+  "resume": {
+    "eyebrow": "Curriculum Vitae",
+    "title": "Resume",
+    "subtitleFe": "Interactive Frontend Developer CV — structured directly from my latest resume.",
+    "subtitleBe": "Java Backend Intern CV — view interactively or inspect the original PDF.",
+    "printBtn": "Print / Save PDF",
+    "openPdfBtn": "Open PDF in new tab",
+    "modeInteractive": "Interactive CV",
+    "modePdf": "Original PDF",
+    "cv": {
+      "summaryTitle": "Professional Summary",
+      "skillsTitle": "Technical Skills",
+      "experienceTitle": "Work Experience",
+      "educationTitle": "Education",
+      "softSkillsTitle": "Soft Skills & Languages",
+      "projectsTitle": "Projects",
+      "skillGroups": {
+        "frontend": "Frontend",
+        "uiDesign": "UI & Design",
+        "others": "Others",
+        "programmingLanguages": "Programming Languages",
+        "frameworksPlatforms": "Frameworks / Platforms",
+        "awsServices": "AWS Services",
+        "databaseManagement": "Database Management",
+        "developmentTools": "Development Tools"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Contact",
+    "subtitle": "Feel free to reach out for Frontend or Java Backend opportunities, collaborations, or project inquiries.",
+    "emailLabel": "Email (Click to copy)",
+    "emailCopied": "Email copied to clipboard!",
+    "emailCopyFail": "Unable to copy email.",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "locationValue": "Go Vap district, Ho Chi Minh city",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "footer": "Nhan Do Chi. Crafted with Next.js, TypeScript & Tailwind CSS."
+  }
 }

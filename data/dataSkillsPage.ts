@@ -1,122 +1,139 @@
-export const skillsFeData = [
+export interface SkillGroup {
+  id: string
+  title: string
+  subtitle: string
+  accent: "indigo" | "cyan" | "violet" | "emerald" | "amber" | "rose"
+  items: string[]
+}
+
+export const skillsFeData: SkillGroup[] = [
   {
-    title: "skills.fe.softSkills",
-    color: "blue",
-    items: [
-      "skills.items.problemSolving",
-      "skills.items.communication",
-      "skills.items.teamwork",
-      "skills.items.fastLearning",
-    ]
-  },
-  {
-    title: "skills.fe.languages",
-    color: "green",
-    items: [
-      "skills.items.english",
-    ]
-  },
-  {
+    id: "frontend",
     title: "skills.fe.frontend",
-    color: "purple",
+    subtitle: "skills.fe.frontendDesc",
+    accent: "indigo",
     items: [
       "skills.items.html",
       "skills.items.css",
       "skills.items.javascript",
       "skills.items.typescript",
+      "skills.items.jquery",
       "skills.items.react",
       "skills.items.next",
-      "skills.items.tailwind",
-      "skills.items.bootstrap",
-      "skills.items.responsive"
-    ]
+    ],
   },
   {
-    title: "skills.fe.stateManagement",
-    color: "geekblue",
+    id: "ui-design",
+    title: "skills.fe.uiDesign",
+    subtitle: "skills.fe.uiDesignDesc",
+    accent: "cyan",
     items: [
-      "skills.items.redux",
-      "skills.items.zustand",
-      "skills.items.reactQuery"
-    ]
+      "skills.items.responsive",
+      "skills.items.tailwind",
+      "skills.items.antd",
+      "skills.items.shadcn",
+      "skills.items.figma",
+      "skills.items.photoshop",
+    ],
   },
   {
-    title: "skills.fe.backendDatabase",
-    color: "volcano",
+    id: "others",
+    title: "skills.fe.others",
+    subtitle: "skills.fe.othersDesc",
+    accent: "violet",
     items: [
       "skills.items.restApi",
-      "skills.items.mssql",
-      "skills.items.mysql",
-      "skills.items.mongodb"
-    ]
+      "skills.items.zustand",
+      "skills.items.tanstackQuery",
+      "skills.items.gitGitlab",
+      "skills.items.redux",
+      "skills.items.reactHookForm",
+      "skills.items.zod",
+    ],
   },
-  {
-    title: "skills.fe.tools",
-    color: "cyan",
-    items: [
-      "skills.items.antd",
-      "skills.items.swiper",
-      "skills.items.figma"
-    ]
-  }
 ]
 
-export const skillsBeData = [
+export const skillsBeData: SkillGroup[] = [
   {
+    id: "programming-languages",
+    title: "skills.be.programmingLanguages",
+    subtitle: "skills.be.programmingLanguagesDesc",
+    accent: "indigo",
+    items: [
+      "skills.items.java",
+      "skills.items.sql",
+      "skills.items.csharp",
+      "skills.items.javascript",
+    ],
+  },
+  {
+    id: "frameworks-platforms",
+    title: "skills.be.frameworksPlatforms",
+    subtitle: "skills.be.frameworksPlatformsDesc",
+    accent: "rose",
+    items: [
+      "skills.items.spring",
+      "skills.items.react",
+      "skills.items.aspnetCore",
+      "skills.items.restApi",
+      "skills.items.html",
+      "skills.items.css",
+      "skills.items.bootstrap",
+      "skills.items.responsive",
+      "skills.items.figma",
+    ],
+  },
+  {
+    id: "aws-services",
+    title: "skills.be.awsServices",
+    subtitle: "skills.be.awsServicesDesc",
+    accent: "amber",
+    items: [
+      "skills.items.awsCloudWatch",
+      "skills.items.awsLambda",
+      "skills.items.awsCloudFormation",
+      "skills.items.awsIam",
+      "skills.items.awsSns",
+      "skills.items.awsEc2",
+      "skills.items.awsS3",
+    ],
+  },
+  {
+    id: "database",
+    title: "skills.be.database",
+    subtitle: "skills.be.databaseDesc",
+    accent: "cyan",
+    items: [
+      "skills.items.mssql",
+      "skills.items.mysql",
+      "skills.items.mongodb",
+    ],
+  },
+  {
+    id: "tools",
+    title: "skills.be.tools",
+    subtitle: "skills.be.toolsDesc",
+    accent: "violet",
+    items: [
+      "skills.items.git",
+      "skills.items.vscode",
+      "skills.items.docker",
+      "skills.items.intellij",
+      "skills.items.postman",
+    ],
+  },
+  {
+    id: "soft-skills",
     title: "skills.be.softSkills",
-    color: "blue",
+    subtitle: "skills.be.softSkillsDesc",
+    accent: "emerald",
     items: [
       "skills.items.problemSolving",
       "skills.items.communication",
       "skills.items.teamwork",
+      "skills.items.computerLiteracy",
       "skills.items.fastLearning",
-    ]
-  },
-  {
-    title: "skills.be.languages",
-    color: "green",
-    items: [
       "skills.items.english",
-    ]
+    ],
   },
-  {
-    title: "skills.be.backend",
-    color: "volcano",
-    items: [
-      "skills.items.java",
-      "skills.items.spring",
-      "skills.items.restApi",
-      "skills.items.jwt",
-      "skills.items.oauth",
-      "skills.items.vnpay"
-    ]
-  },
-  {
-    title: "skills.be.database",
-    color: "geekblue",
-    items: [
-      "skills.items.mysql",
-      "skills.items.mssql",
-      "skills.items.mongodb"
-    ]
-  },
-  {
-    title: "skills.be.securityPerformance",
-    color: "red",
-    items: [
-      "skills.items.redis",
-      "skills.items.bucket4j",
-      "skills.items.jwt",
-      "skills.items.rabbitmq",
-      "skills.items.springAi",
-    ]
-  },
-  {
-    title: "skills.be.tools",
-    color: "cyan",
-    items: [
-      "skills.items.git",
-      "skills.items.postman",
-    ]
-  }
 ]

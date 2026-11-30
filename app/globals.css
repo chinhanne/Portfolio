@@ -1,77 +1,48 @@
 @import "tailwindcss";
 
-/* Tailwind v4: use class-based dark mode instead of prefers-color-scheme */
+/* Tailwind v4: class-based dark mode */
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
 }
 
 .dark {
-  --background: #0a0a0f;
-  --foreground: #e4e4e7;
+  --background: #070a12;
+  --foreground: #f1f5f9;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-  transition: background-color 0.35s ease, color 0.35s ease;
-}
-
-/* ── Light section gradient ── */
-.section-base {
-  background: linear-gradient(
-    to bottom,
-    #fafaf9,
-    #f8fafc,
-    #f1f5f9
-  );
-  transition: background 0.35s ease;
-}
-
-/* ── Dark section gradient — deep, rich dark with subtle blue tint ── */
-.dark .section-base {
-  background: linear-gradient(
-    to bottom,
-    #0c0c14,
-    #0a0a12,
-    #08080e
-  );
-}
-
-/* ── Navbar transition ── */
-nav {
-  transition: background-color 0.35s ease, border-color 0.35s ease;
-}
-
-.card-hover {
-  @apply transition duration-300 hover:-translate-y-1 hover:shadow-xl;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
 html {
   scroll-behavior: smooth;
 }
 
-/* ── Dark mode scrollbar ── */
-.dark ::-webkit-scrollbar {
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Global custom scrollbar */
+::-webkit-scrollbar {
   width: 8px;
 }
-.dark ::-webkit-scrollbar-track {
-  background: #18181b;
+::-webkit-scrollbar-track {
+  background: transparent;
 }
-.dark ::-webkit-scrollbar-thumb {
-  background: #3f3f46;
-  border-radius: 4px;
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
 }
-.dark ::-webkit-scrollbar-thumb:hover {
-  background: #52525b;
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
 }

@@ -6,23 +6,9 @@ import i18n from "@/i18n";
 import { App as AntApp, ConfigProvider, theme as antTheme } from "antd";
 import { AppProvider, useApp } from "@/context/AppContext";
 
-// Inner component that can access useApp() (inside AppProvider)
 function AntdThemeWrapper({ children }: { children: React.ReactNode }) {
-  const { theme, mounted } = useApp();
-
+  const { theme } = useApp();
   const isDark = theme === "dark";
-
-  // Don't render children until mounted to prevent hydration mismatch flash
-  if (!mounted) {
-    return (
-      <div style={{
-        position: "fixed",
-        inset: 0,
-        background: "#0a0a0f",
-        zIndex: 9999,
-      }} />
-    );
-  }
 
   return (
     <ConfigProvider
@@ -31,62 +17,40 @@ function AntdThemeWrapper({ children }: { children: React.ReactNode }) {
           ? antTheme.darkAlgorithm
           : antTheme.defaultAlgorithm,
         token: {
-          colorPrimary: "#6366f1",
-          borderRadius: 8,
+          colorPrimary: isDark ? "#6366f1" : "#4f46e5",
+          borderRadius: 10,
+          fontFamily: "var(--font-sans), ui-sans-serif, system-ui, sans-serif",
           ...(isDark && {
-            colorBgContainer: "#18181b",
-            colorBgElevated: "#1f1f23",
-            colorBgLayout: "#0a0a0f",
-            colorBorder: "#2e2e35",
-            colorBorderSecondary: "#27272a",
-            colorText: "#e4e4e7",
-            colorTextSecondary: "#a1a1aa",
-            colorTextTertiary: "#71717a",
-            colorTextQuaternary: "#52525b",
-            colorBgSpotlight: "#27272a",
+            colorBgContainer: "#0f1624",
+            colorBgElevated: "#161f33",
+            colorBgLayout: "#070a12",
+            colorBorder: "rgba(148, 163, 184, 0.18)",
+            colorBorderSecondary: "rgba(148, 163, 184, 0.12)",
+            colorText: "#f1f5f9",
+            colorTextSecondary: "#94a3b8",
           }),
         },
         components: {
-          ...(isDark && {
-            Card: {
-              colorBgContainer: "#18181b",
-              colorBorderSecondary: "#2e2e35",
-            },
-            Tag: {
-              defaultBg: "#27272a",
-              defaultColor: "#d4d4d8",
-            },
-            Segmented: {
-              itemSelectedBg: "#6366f1",
-              itemSelectedColor: "#ffffff",
-              itemHoverBg: "#27272a",
-              trackBg: "#18181b",
-              itemColor: "#a1a1aa",
-            },
-            Switch: {
-              colorPrimary: "#6366f1",
-              colorPrimaryHover: "#818cf8",
-            },
-            Button: {
-              colorBgContainer: "#27272a",
-              colorBorder: "#3f3f46",
-              colorText: "#e4e4e7",
-            },
-          }),
-          ...(!isDark && {
-            Segmented: {
-              itemSelectedBg: "#dbeafe",
-              itemSelectedColor: "#1d4ed8",
-              itemHoverBg: "#f1f5f9",
-            },
-          }),
+          Segmented: isDark
+            ? {
+                itemSelectedBg: "#4f46e5",
+                itemSelectedColor: "#ffffff",
+                itemHoverBg: "#1e293b",
+                trackBg: "#0f172a",
+                itemColor: "#94a3b8",
+              }
+            : {
+                itemSelectedBg: "#4f46e5",
+                itemSelectedColor: "#ffffff",
+                itemHoverBg: "#e2e8f0",
+                trackBg: "#f1f5f9",
+                itemColor: "#475569",
+              },
         },
       }}
     >
       <AntApp>
-        <I18nextProvider i18n={i18n}>
-          {children}
-        </I18nextProvider>
+        <I18nextProvider i18n={i18n}>{children}</I18nextProvider>
       </AntApp>
     </ConfigProvider>
   );
@@ -99,9 +63,7 @@ export default function Providers({
 }) {
   return (
     <AppProvider>
-      <AntdThemeWrapper>
-        {children}
-      </AntdThemeWrapper>
+      <AntdThemeWrapper>{children}</AntdThemeWrapper>
     </AppProvider>
   );
 }

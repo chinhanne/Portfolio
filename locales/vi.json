@@ -1,87 +1,269 @@
 {
-    "hero": {
-        "fe": {
-            "title": "Tôi xây dựng các ứng dụng web hiện đại, tương thích trên nhiều thiết bị và hiệu năng cao bằng React và Next.js.",
-            "item_one": "Kỹ sư công nghệ thông tin",
-            "item_two": "Frontend Developer",
-            "item_three": "Tập trung UI/UX",
-            "buttonView": "Xem dự án của tôi",
-            "scrollTitle": "Kéo xuống"
-        },
-        "be": {
-            "title": "Tôi xây dựng các hệ thống backend có khả năng mở rộng và hiệu năng cao bằng Java, Spring Boot và API RESTful.",
-            "item_one": "Kỹ sư công nghệ thông tin",
-            "item_two": "Backend Developer",
-            "item_three": "RESTful API",
-            "buttonView": "Xem dự án của tôi",
-            "scrollTitle": "Kéo xuống"
-        }
+  "nav": {
+    "skills": "Kỹ năng",
+    "experience": "Kinh nghiệm & Học vấn",
+    "experienceBe": "Học vấn",
+    "projects": "Dự án",
+    "resume": "Hồ sơ CV",
+    "contact": "Liên hệ",
+    "available": "Sẵn sàng hợp tác"
+  },
+  "hero": {
+    "fe": {
+      "badge": "Frontend Developer • Công ty Mebisoft",
+      "name": "Nhan Do Chi",
+      "role": "Frontend Developer",
+      "summary": "Lập trình viên Frontend với gần 1 năm kinh nghiệm xây dựng ứng dụng web tương thích đa thiết bị bằng React.js, Next.js, TypeScript và Tailwind CSS. Thành thạo chuyển đổi thiết kế Figma thành giao diện thân thiện với người dùng, phát triển component tái sử dụng, tích hợp REST API và quản lý trạng thái ứng dụng. Tập trung viết mã nguồn dễ bảo trì và mang lại trải nghiệm nhất quán trên mọi thiết bị.",
+      "item_one": "Gần 1 năm kinh nghiệm",
+      "item_two": "Công ty Mebisoft (01/2026 - Hiện tại)",
+      "item_three": "Quận Gò Vấp, TP. Hồ Chí Minh",
+      "buttonView": "Xem dự án",
+      "buttonResume": "Xem CV",
+      "scrollTitle": "Kéo xuống",
+      "stats": {
+        "expValue": "~1 Năm",
+        "expLabel": "Kinh nghiệm Frontend",
+        "projValue": "3 Dự án",
+        "projLabel": "Sản phẩm thực tế",
+        "focusValue": "React & Next.js",
+        "focusLabel": "Chuyên môn cốt lõi"
+      }
     },
-    "skills": {
-        "title": "Kỹ năng",
-        "fe": {
-            "softSkills": "Kỹ năng mềm",
-            "languages": "Ngôn ngữ",
-            "frontend": "Frontend",
-            "stateManagement": "Quản lý trạng thái",
-            "backendDatabase": "Backend & Cơ sở dữ liệu",
-            "tools": "Công cụ"
-        },
-        "be": {
-            "softSkills": "Kỹ năng mềm",
-            "languages": "Ngôn ngữ",
-            "backend": "Backend",
-            "database": "Cơ sở dữ liệu",
-            "securityPerformance": "Bảo mật & Hiệu năng",
-            "tools": "Công cụ & Hạ tầng"
-        },
-        "items": {
-            "problemSolving": "Giải quyết vấn đề",
-            "communication": "Kỹ năng giao tiếp",
-            "teamwork": "Làm việc nhóm & hợp tác",
-            "fastLearning": "Học nhanh & thích nghi",
-            "english": "Tiếng Anh (B1)",
-            "html": "HTML5",
-            "css": "CSS3",
-            "javascript": "JavaScript",
-            "typescript": "TypeScript",
-            "react": "ReactJS",
-            "next": "Next.js",
-            "tailwind": "Tailwind CSS",
-            "bootstrap": "Bootstrap",
-            "responsive": "Thiết kế responsive",
-            "redux": "Redux Toolkit",
-            "zustand": "Zustand",
-            "reactQuery": "React Query",
-            "restApi": "RESTful API",
-            "mssql": "SQL Server",
-            "mysql": "MySQL",
-            "mongodb": "MongoDB",
-            "java": "Java",
-            "spring": "Spring Boot",
-            "jwt": "Xác thực JWT",
-            "oauth": "OAuth2 (Google, GitHub)",
-            "vnpay": "Cổng thanh toán VNPAY",
-            "redis": "Redis (Cache, Session, Refresh Token)",
-            "bucket4j": "Giới hạn request Bucket4j",
-            "rabbitmq": "RabbitMQ",
-            "springAi": "Spring AI",
-            "git": "Git",
-            "postman": "Postman",
-            "figma": "Figma",
-            "antd": "Ant Design",
-            "swiper": "Swiper"
-        }
-    },
-    "projects": {
-        "title": "Dự án",
-        "viewDetail": "Xem chi tiết",
-        "hideDetail": "Ẩn chi tiết"
-    },
-    "resume": {
-        "title": "Bản tóm tắt"
-    },
-    "contact": {
-        "title": "Liên hệ"
+    "be": {
+      "badge": "Java Backend Intern • Đại học Công nghệ TP.HCM",
+      "name": "Nhan Do Chi",
+      "role": "Java Backend Intern",
+      "summary": "Sinh viên ngành Công nghệ Thông tin tại Đại học Công nghệ TP.HCM, định hướng phát triển Java Backend với Spring Boot, thiết kế CSDL quan hệ trên MySQL, RESTful API, xác thực JWT & OAuth2, Redis cache, giới hạn request Bucket4j, RabbitMQ gửi mail bất đồng bộ, cổng thanh toán VNPAY, Spring AI và dịch vụ AWS.",
+      "item_one": "Kỹ sư Công nghệ Thông tin",
+      "item_two": "Ho Chi Minh City University of Technology (09/2021 - Hiện tại)",
+      "item_three": "Quận Gò Vấp, TP. Hồ Chí Minh",
+      "buttonView": "Xem dự án",
+      "buttonResume": "Xem CV",
+      "scrollTitle": "Kéo xuống",
+      "stats": {
+        "expValue": "Java & Spring Boot",
+        "expLabel": "Nền tảng Backend cốt lõi",
+        "projValue": "2 Dự án",
+        "projLabel": "Booking Room & E-Commerce",
+        "focusValue": "AWS & Docker",
+        "focusLabel": "Cloud, Cache & Messaging"
+      }
     }
+  },
+  "skills": {
+    "eyebrow": "Năng lực chuyên môn",
+    "title": "Kỹ năng kỹ thuật",
+    "subtitleFe": "Các công nghệ cốt lõi, thư viện giao diện và công cụ quản lý state tôi sử dụng hằng ngày để xây dựng ứng dụng web.",
+    "subtitleBe": "Ngôn ngữ lập trình, framework/nền tảng, dịch vụ AWS, cơ sở dữ liệu, công cụ phát triển và kỹ năng mềm theo CV Java Backend.",
+    "fe": {
+      "frontend": "Frontend",
+      "frontendDesc": "Ngôn ngữ nền tảng & framework React hiện đại",
+      "uiDesign": "UI & Thiết kế",
+      "uiDesignDesc": "Hệ thống giao diện, responsive & chuyển đổi Figma",
+      "others": "State, API & Công cụ",
+      "othersDesc": "Quản lý dữ liệu, form validation & Git/GitLab"
+    },
+    "be": {
+      "programmingLanguages": "Ngôn ngữ lập trình",
+      "programmingLanguagesDesc": "Ngôn ngữ backend & truy vấn dữ liệu",
+      "frameworksPlatforms": "Framework / Nền tảng",
+      "frameworksPlatformsDesc": "Framework server, REST API & giao diện web",
+      "awsServices": "Dịch vụ AWS",
+      "awsServicesDesc": "Hạ tầng cloud, lưu trữ, IAM & serverless",
+      "database": "Quản trị cơ sở dữ liệu",
+      "databaseDesc": "Cơ sở dữ liệu quan hệ & NoSQL",
+      "tools": "Công cụ phát triển",
+      "toolsDesc": "IDE, container, kiểm thử API & Git",
+      "softSkills": "Kỹ năng mềm & Ngoại ngữ",
+      "softSkillsDesc": "Làm việc nhóm, tin học văn phòng & Tiếng Anh"
+    },
+    "items": {
+      "problemSolving": "Giải quyết vấn đề",
+      "communication": "Kỹ năng giao tiếp",
+      "teamwork": "Làm việc nhóm & hợp tác",
+      "computerLiteracy": "Tin học văn phòng (Word, Excel, PowerPoint)",
+      "fastLearning": "Học nhanh & thích nghi",
+      "english": "Tiếng Anh (B1)",
+      "html": "HTML5",
+      "css": "CSS3",
+      "javascript": "JavaScript",
+      "typescript": "TypeScript",
+      "jquery": "jQuery",
+      "react": "React.js",
+      "next": "Next.js",
+      "tailwind": "Tailwind CSS",
+      "bootstrap": "Bootstrap",
+      "antd": "Ant Design",
+      "shadcn": "Shadcn",
+      "figma": "Figma",
+      "photoshop": "Photoshop",
+      "responsive": "Responsive Design",
+      "restApi": "REST APIs",
+      "zustand": "Zustand",
+      "tanstackQuery": "TanStack Query",
+      "gitGitlab": "Git/GitLab",
+      "redux": "Redux Toolkit",
+      "reactHookForm": "React Hook Form",
+      "zod": "Zod",
+      "mssql": "MSSQL Server",
+      "mysql": "MySQL",
+      "mongodb": "MongoDB",
+      "java": "Java",
+      "sql": "SQL",
+      "csharp": "C#",
+      "spring": "Spring Boot",
+      "aspnetCore": "ASP.NET Core",
+      "awsCloudWatch": "CloudWatch",
+      "awsLambda": "Lambda",
+      "awsCloudFormation": "CloudFormation",
+      "awsIam": "IAM",
+      "awsSns": "SNS",
+      "awsEc2": "EC2",
+      "awsS3": "S3",
+      "git": "Git",
+      "vscode": "VS Code",
+      "docker": "Docker",
+      "intellij": "IntelliJ IDEA",
+      "postman": "Postman"
+    }
+  },
+  "experience": {
+    "eyebrow": "Hồ sơ cá nhân",
+    "title": "Kinh nghiệm & Học vấn",
+    "eyebrowBe": "Nền tảng học vấn",
+    "titleBe": "Học vấn",
+    "workLabel": "Kinh nghiệm làm việc",
+    "educationLabel": "Học vấn",
+    "fe": {
+      "company": "Mebisoft Company",
+      "role": "Frontend Developer",
+      "period": "01/2026 - Hiện tại",
+      "location": "TP. Hồ Chí Minh",
+      "summary": "Phát triển các ứng dụng web doanh nghiệp và thương mại điện tử với React.js, Next.js, TypeScript, TanStack Query, Zustand, Ant Design và Shadcn UI.",
+      "tags": [
+        "Chuyển đổi Figma sang UI Responsive",
+        "Tích hợp REST API chuẩn TypeScript",
+        "Hệ thống quy trình & quản lý tài liệu",
+        "Thương mại điện tử & Real-time SignalR"
+      ]
+    },
+    "education": {
+      "school": "Ho Chi Minh City University of Technology",
+      "degree": "Kỹ sư Công nghệ Thông tin (Engineer's Degree in Information Technology)",
+      "period": "09/2021 - Hiện tại",
+      "location": "TP. Hồ Chí Minh"
+    }
+  },
+  "projects": {
+    "eyebrow": "Sản phẩm tiêu biểu",
+    "title": "Dự án thực tế",
+    "subtitleFe": "Các dự án web thực tế đã tham gia phát triển tại Mebisoft Company từ 01/2026 đến nay.",
+    "subtitleBe": "Các dự án từ CV Java Backend, sử dụng Spring Boot, MySQL, JWT, OAuth2, VNPAY, Redis, RabbitMQ và Spring AI.",
+    "viewDetail": "Xem chi tiết",
+    "hideDetail": "Thu gọn",
+    "techStackLabel": "Công nghệ sử dụng",
+    "roleLabel": "Vai trò",
+    "repoLabel": "Mã nguồn GitHub",
+    "fe": {
+      "items": {
+        "dat": {
+          "period": "08/2026 - Hiện tại",
+          "summary": "Hệ thống quản lý hợp đồng & tài liệu doanh nghiệp với trình chỉnh sửa đa trang, lịch sử phê duyệt và trình thiết kế luồng duyệt QR trực quan.",
+          "b1": "Chuyển đổi thiết kế Figma thành giao diện responsive cho các tính năng tạo, chỉnh sửa hợp đồng, theo dõi phiên bản, tệp đính kèm và quản lý mẫu.",
+          "b2": "Phát triển tính năng chỉnh sửa và xem trước tài liệu đa trang, bao gồm bình luận, phản hồi, dòng thời gian lịch sử và theo dõi phê duyệt.",
+          "b3": "Triển khai quy trình dựa trên mã QR và xây dựng trình tạo workflow trực quan hỗ trợ cấu hình bước, phân nhánh, người tham gia, cảnh báo mốc thời gian và thông báo.",
+          "b4": "Tích hợp REST API cho các phân hệ tài liệu và quy trình với kiểu dữ liệu rõ ràng và xử lý lỗi nhất quán."
+        },
+        "rms": {
+          "period": "04/2026 - 07/2026",
+          "summary": "Hệ thống quản lý tuyển dụng và nhân sự toàn diện với quy trình ứng viên, đánh giá hiệu suất và chuyển đổi đa cổng thông tin.",
+          "b1": "Phát triển giao diện responsive cho sàng lọc ứng viên, quản lý vòng tuyển dụng, đặt lịch phỏng vấn và hồ sơ nhân viên, tích hợp tìm kiếm và bộ lọc.",
+          "b2": "Xây dựng tính năng đánh giá hiệu suất, báo cáo nhân sự, nghỉ việc (offboarding) và phê duyệt yêu cầu nhân viên theo phân quyền.",
+          "b3": "Triển khai giao diện tối (dark mode), thông báo, đa ngôn ngữ và chuyển đổi giữa các cổng portal.",
+          "b4": "Tích hợp REST API xuyên suốt các phân hệ tuyển dụng và quản lý nhân sự."
+        },
+        "nhuy": {
+          "period": "01/2026 - 04/2026",
+          "summary": "Website thương mại điện tử cho khách hàng và quản trị viên tích hợp chọn địa chỉ Vietmap, thanh toán QR và theo dõi đơn hàng real-time qua SignalR.",
+          "b1": "Chuyển đổi thiết kế Figma thành giao diện responsive cho trang khách hàng và trang quản trị bằng React.js, TypeScript, Tailwind CSS và các UI component tái sử dụng.",
+          "b2": "Phát triển trang danh sách và chi tiết sản phẩm với tìm kiếm, lọc, phân trang, thư viện ảnh và tùy chỉnh sản phẩm.",
+          "b3": "Triển khai giỏ hàng lưu trữ bền vững, tính năng Mua ngay và quy trình thanh toán hỗ trợ giao hàng, tự đến lấy, hẹn giờ đặt hàng, chọn địa chỉ qua Vietmap và thanh toán QR.",
+          "b4": "Xây dựng các tính năng quản trị đơn hàng, giờ hoạt động, tùy chọn sản phẩm, đồng thời tích hợp theo dõi đơn hàng và thông báo thời gian thực bằng SignalR."
+        }
+      }
+    },
+    "be": {
+      "items": {
+        "booking": {
+          "period": "Dec - Present",
+          "role": "Backend Developer",
+          "summary": "Hệ thống đặt phòng xây dựng bằng Spring Boot, MySQL, JWT, Redis, Bucket4j, OAuth2 (Google, GitHub), VNPAY API, RabbitMQ và Spring AI.",
+          "b1": "Thiết kế và phát triển lược đồ cơ sở dữ liệu quan hệ trên MySQL.",
+          "b2Title": "Xây dựng hệ thống đặt phòng sử dụng Spring Boot",
+          "b2_1": "Triển khai xác thực JWT, refresh token & đăng xuất kết hợp Redis",
+          "b2_2": "Tích hợp đăng nhập OAuth qua Google & GitHub",
+          "b2_3": "Áp dụng giới hạn tần suất request (rate limiting) bằng Bucket4j + Redis",
+          "b2_4": "Phát triển các API đặt phòng, tìm kiếm, thống kê và bình luận",
+          "b2_5": "Tích hợp cổng thanh toán VNPAY",
+          "b2_6": "Triển khai gửi email bất đồng bộ sau khi đặt phòng bằng RabbitMQ",
+          "b2_7": "Ứng dụng Spring AI cho các tính năng thông minh"
+        },
+        "ecommerce": {
+          "period": "Sep - Dec 2024",
+          "role": "Backend Developer, Frontend Developer",
+          "summary": "Website thương mại điện tử sử dụng Java, Spring Boot, MySQL, JWT, VNPAY API, Google OAuth2 và ReactJs.",
+          "b1": "Thiết kế và phát triển lược đồ cơ sở dữ liệu quan hệ trên MySQL.",
+          "b2Title": "Xây dựng và tối ưu các RESTful API cho:",
+          "b2_1": "Xác thực người dùng, bao gồm đăng nhập bằng Google OAuth2.",
+          "b2_2": "Quản lý sản phẩm, Giỏ hàng, Xử lý đơn hàng, Quản lý mã giảm giá, Theo dõi tồn kho, Tích hợp thanh toán qua VNPAY, Quản lý bình luận sản phẩm.",
+          "b2_3": "Triển khai xác thực JWT đảm bảo bảo mật và quản lý phiên đăng nhập liền mạch.",
+          "b2_4": "Tích hợp các API vào giao diện React frontend.",
+          "b2_5": "Sử dụng Axios để gọi dữ liệu bất đồng bộ hiệu quả.",
+          "b2_6": "Cấu hình CORS để cho phép các yêu cầu cross-origin an toàn."
+        }
+      }
+    }
+  },
+  "resume": {
+    "eyebrow": "Hồ sơ cá nhân",
+    "title": "CV / Bản tóm tắt",
+    "subtitleFe": "CV Frontend Developer tương tác — đồng bộ trực tiếp theo hồ sơ mới nhất.",
+    "subtitleBe": "CV Java Backend Intern — xem trực tiếp hoặc mở bản PDF gốc.",
+    "printBtn": "In / Lưu PDF",
+    "openPdfBtn": "Mở PDF ở tab mới",
+    "modeInteractive": "CV tương tác",
+    "modePdf": "File PDF gốc",
+    "cv": {
+      "summaryTitle": "Tóm tắt chuyên môn",
+      "skillsTitle": "Kỹ năng kỹ thuật",
+      "experienceTitle": "Kinh nghiệm làm việc",
+      "educationTitle": "Học vấn",
+      "softSkillsTitle": "Kỹ năng mềm & Ngoại ngữ",
+      "projectsTitle": "Dự án",
+      "skillGroups": {
+        "frontend": "Frontend",
+        "uiDesign": "UI & Thiết kế",
+        "others": "Khác",
+        "programmingLanguages": "Ngôn ngữ lập trình",
+        "frameworksPlatforms": "Framework / Nền tảng",
+        "awsServices": "Dịch vụ AWS",
+        "databaseManagement": "Quản trị cơ sở dữ liệu",
+        "developmentTools": "Công cụ phát triển"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Kết nối",
+    "title": "Liên hệ",
+    "subtitle": "Hãy liên hệ với tôi nếu bạn đang tìm kiếm lập trình viên Frontend hoặc Java Backend cho dự án và cơ hội hợp tác.",
+    "emailLabel": "Email (Nhấn để sao chép)",
+    "emailCopied": "Đã sao chép email!",
+    "emailCopyFail": "Sao chép email thất bại.",
+    "phoneLabel": "Điện thoại",
+    "locationLabel": "Khu vực",
+    "locationValue": "Quận Gò Vấp, TP. Hồ Chí Minh",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "footer": "Nhan Do Chi. Thiết kế và phát triển với Next.js, TypeScript & Tailwind CSS."
+  }
 }

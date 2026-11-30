@@ -1,6 +1,12 @@
 'use client'
 
-import { createContext, useContext, useState, useEffect, useCallback } from "react"
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useCallback,
+  useSyncExternalStore,
+} from "react"
 import i18n from "@/i18n"
 
 type Mode = "FE" | "BE"
@@ -19,47 +25,79 @@ interface AppContextType {
 
 const AppContext = createContext<AppContextType | null>(null)
 
+const STORAGE_EVENT = "app-pref-change"
+const emptySubscribe = () => () => {}
+
+function subscribeStorage(callback: () => void) {
+  window.addEventListener("storage", callback)
+  window.addEventListener(STORAGE_EVENT, callback)
+  return () => {
+    window.removeEventListener("storage", callback)
+    window.removeEventListener(STORAGE_EVENT, callback)
+  }
+}
+
+function readStored<T extends string>(key: string, valid: readonly T[], fallback: T): T {
+  if (typeof window === "undefined") return fallback
+  const value = localStorage.getItem(key) as T | null
+  return value && valid.includes(value) ? value : fallback
+}
+
 export function AppProvider({ children }: { children: React.ReactNode }) {
-  // Use defaults for SSR — read localStorage only after mount to avoid hydration mismatch
-  const [mode, setModeState] = useState<Mode>("FE")
-  const [theme, setThemeState] = useState<Theme>("light")
-  const [language, setLanguageState] = useState<Language>("vi")
-  const [mounted, setMounted] = useState(false)
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  )
 
-  // On mount: read saved preferences from localStorage
+  const mode = useSyncExternalStore<Mode>(
+    subscribeStorage,
+    () => readStored("mode", ["FE", "BE"] as const, "FE"),
+    () => "FE"
+  )
+
+  const theme = useSyncExternalStore<Theme>(
+    subscribeStorage,
+    () => readStored("theme", ["light", "dark"] as const, "light"),
+    () => "light"
+  )
+
+  const language = useSyncExternalStore<Language>(
+    subscribeStorage,
+    () => readStored("language", ["vi", "en"] as const, "en"),
+    () => "en"
+  )
+
+  const updateStorage = useCallback((key: string, value: string) => {
+    localStorage.setItem(key, value)
+    window.dispatchEvent(new Event(STORAGE_EVENT))
+  }, [])
+
+  const setMode = useCallback(
+    (newMode: Mode) => updateStorage("mode", newMode),
+    [updateStorage]
+  )
+
+  const setTheme = useCallback(
+    (newTheme: Theme) => updateStorage("theme", newTheme),
+    [updateStorage]
+  )
+
+  const setLanguage = useCallback(
+    (newLang: Language) => {
+      updateStorage("language", newLang)
+      i18n.changeLanguage(newLang)
+    },
+    [updateStorage]
+  )
+
   useEffect(() => {
-    const savedMode = localStorage.getItem("mode") as Mode
-    const savedTheme = localStorage.getItem("theme") as Theme
-    const savedLang = localStorage.getItem("language") as Language
-
-    if (savedMode === "FE" || savedMode === "BE") setModeState(savedMode)
-    if (savedTheme === "light" || savedTheme === "dark") setThemeState(savedTheme)
-    if (savedLang === "vi" || savedLang === "en") {
-      setLanguageState(savedLang)
-      i18n.changeLanguage(savedLang)
+    if (i18n.language !== language) {
+      i18n.changeLanguage(language)
     }
+    document.documentElement.lang = language
+  }, [language])
 
-    setMounted(true)
-  }, [])
-
-  // Custom setters that persist AND apply side effects immediately
-  const setMode = useCallback((newMode: Mode) => {
-    setModeState(newMode)
-    localStorage.setItem("mode", newMode)
-  }, [])
-
-  const setTheme = useCallback((newTheme: Theme) => {
-    setThemeState(newTheme)
-    localStorage.setItem("theme", newTheme)
-  }, [])
-
-  const setLanguage = useCallback((newLang: Language) => {
-    setLanguageState(newLang)
-    localStorage.setItem("language", newLang)
-    i18n.changeLanguage(newLang) // Sync i18n immediately — no useEffect delay
-  }, [])
-
-  // Toggle dark class on <html> reactively
   useEffect(() => {
     const root = document.documentElement
     if (theme === "dark") {
@@ -70,7 +108,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   }, [theme])
 
   return (
-    <AppContext.Provider value={{ mode, setMode, theme, setTheme, language, setLanguage, mounted }}>
+    <AppContext.Provider
+      value={{ mode, setMode, theme, setTheme, language, setLanguage, mounted }}
+    >
       {children}
     </AppContext.Provider>
   )

@@ -7,17 +7,23 @@ export function useInView() {
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
+    const el = ref.current
+    if (!el) return
+
     const observer = new IntersectionObserver(
       ([entry]) => {
-        setVisible(entry.isIntersecting)
+        if (entry.isIntersecting) {
+          setVisible(true)
+          observer.disconnect()
+        }
       },
       {
-        threshold: 0.3
+        threshold: 0.08,
+        rootMargin: "0px 0px -40px 0px",
       }
     )
 
-    if (ref.current) observer.observe(ref.current)
-
+    observer.observe(el)
     return () => observer.disconnect()
   }, [])
 
